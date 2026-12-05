@@ -1,0 +1,13 @@
+split,class,count
+train,Longitudinal Crack,671
+train,Transverse Crack,55
+train,Alligator Crack,740
+train,Pothole,1578
+val,Longitudinal Crack,148
+val,Transverse Crack,6
+val,Alligator Crack,169
+val,Pothole,260
+test,Longitudinal Crack,133
+test,Transverse Crack,7
+test,Alligator Crack,154
+test,Pothole,324

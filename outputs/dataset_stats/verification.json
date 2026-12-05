@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-05T08:04:39.796590+00:00",
+  "dataset_root": "data/splits_india_2000",
+  "data_yaml": "data/splits_india_2000/data.yaml",
+  "data_yaml_exists": true,
+  "splits": {
+    "train": {
+      "images": 1400,
+      "labels": 1400,
+      "missing_labels": [],
+      "orphan_labels": [],
+      "empty_labels": 0,
+      "malformed_rows": 0,
+      "out_of_range_rows": 0,
+      "boxes": 3044,
+      "image_load_failures": []
+    },
+    "val": {
+      "images": 300,
+      "labels": 300,
+      "missing_labels": [],
+      "orphan_labels": [],
+      "empty_labels": 0,
+      "malformed_rows": 0,
+      "out_of_range_rows": 0,
+      "boxes": 583,
+      "image_load_failures": []
+    },
+    "test": {
+      "images": 300,
+      "labels": 300,
+      "missing_labels": [],
+      "orphan_labels": [],
+      "empty_labels": 0,
+      "malformed_rows": 0,
+      "out_of_range_rows": 0,
+      "boxes": 618,
+      "image_load_failures": []
+    }
+  },
+  "overlaps": {
+    "train_vs_val": 0,
+    "train_vs_test": 0,
+    "val_vs_test": 0
+  },
+  "class_distribution": {
+    "0:Longitudinal Crack": 952,
+    "1:Transverse Crack": 68,
+    "2:Alligator Crack": 1063,
+    "3:Pothole": 2162
+  },
+  "errors": [],
+  "total_images": 2000,
+  "total_boxes": 4245,
+  "manifest_sha256": "6ac775e8e67673ba91bf5c01e72d2cea9dd911129bfe71d6499f9640968f8efb",
+  "ok": true
+}

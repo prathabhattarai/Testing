@@ -1,0 +1,10 @@
+path: /home/pratha/Downloads/RoadGuard-AI/data/splits_cpu
+train: train/images
+val: val/images
+test: test/images
+nc: 4
+names:
+  0: Longitudinal Crack
+  1: Transverse Crack
+  2: Alligator Crack
+  3: Pothole

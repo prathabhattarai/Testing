@@ -1,0 +1,52 @@
+{
+  "source_root": "data/raw/RDD2022",
+  "total_images": 2000,
+  "parsed_images_before_sampling": 3223,
+  "max_images": 2000,
+  "skipped_images_without_target_boxes": 4483,
+  "splits": {
+    "train": 1400,
+    "val": 300,
+    "test": 300
+  },
+  "class_distribution_total": {
+    "Longitudinal Crack": 952,
+    "Transverse Crack": 68,
+    "Alligator Crack": 1063,
+    "Pothole": 2162
+  },
+  "class_distribution_per_split": {
+    "train": {
+      "Pothole": 1578,
+      "Longitudinal Crack": 671,
+      "Alligator Crack": 740,
+      "Transverse Crack": 55
+    },
+    "val": {
+      "Pothole": 260,
+      "Alligator Crack": 169,
+      "Longitudinal Crack": 148,
+      "Transverse Crack": 6
+    },
+    "test": {
+      "Pothole": 324,
+      "Alligator Crack": 154,
+      "Longitudinal Crack": 133,
+      "Transverse Crack": 7
+    }
+  },
+  "classes": [
+    "Longitudinal Crack",
+    "Transverse Crack",
+    "Alligator Crack",
+    "Pothole"
+  ],
+  "rdd2022_label_map": {
+    "D00": 0,
+    "D10": 1,
+    "D20": 2,
+    "D40": 3
+  },
+  "seed": 42,
+  "data_yaml": "data/splits_india_2000/data.yaml"
+}

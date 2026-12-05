@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Secrets / environment
+.env
+*.key
+*.pem
+
+# Large datasets (kept outside GitHub; see docs/dataset_documentation.md)
+data/raw/*
+!data/raw/.gitkeep
+data/local_images/*
+!data/local_images/.gitkeep
+data/annotations/*
+!data/annotations/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/splits/*
+!data/splits/.gitkeep
+
+# Trained model weights (large binaries; keep evidence outside git)
+models/pretrained/*
+!models/pretrained/.gitkeep
+models/trained/*
+!models/trained/.gitkeep
+runs/
+*.pt
+*.onnx
+*.engine
+
+# Outputs
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+outputs/annotated_images/*
+!outputs/annotated_images/.gitkeep
+outputs/reports/*
+!outputs/reports/.gitkeep
+outputs/evaluations/*
+!outputs/evaluations/.gitkeep
+
+# Database (runtime data; recreated automatically)
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+database/*.sqlite3
+
+# Tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.log

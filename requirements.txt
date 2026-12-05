@@ -1,0 +1,45 @@
+# RoadGuard AI - Python dependencies
+# Tested on Fedora Linux. Create a virtual environment first (see README).
+#
+# NOTE on PyTorch: ultralytics pulls in torch/torchvision automatically.
+# For a CPU-only Fedora machine you can install torch explicitly with:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# For NVIDIA GPU support follow https://pytorch.org/get-started/locally/
+
+# Web application
+streamlit>=1.32.0
+
+# Computer vision / AI model (YOLO11 via Ultralytics, built on PyTorch)
+ultralytics>=8.3.0
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+
+# Data handling and analysis
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization
+plotly>=5.18.0
+matplotlib>=3.7.0
+
+# Interactive map
+folium>=0.15.0
+streamlit-folium>=0.15.0
+
+# Progress bars / logging helpers
+tqdm>=4.66.0
+
+# Safe XML parsing helpers for Pascal VOC conversion
+lxml>=4.9.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Dataset splitting / statistics
+scikit-learn>=1.3.0
+
+# YAML for data.yaml generation
+PyYAML>=6.0.0

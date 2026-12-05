@@ -1,0 +1,52 @@
+{
+  "source_root": "data/raw/RDD2022_extracted/RDD2022/Czech/Czech",
+  "total_images": 240,
+  "parsed_images_before_sampling": 1072,
+  "max_images": 240,
+  "skipped_images_without_target_boxes": 1757,
+  "splits": {
+    "train": 168,
+    "val": 36,
+    "test": 36
+  },
+  "class_distribution_total": {
+    "Longitudinal Crack": 184,
+    "Transverse Crack": 121,
+    "Alligator Crack": 74,
+    "Pothole": 95
+  },
+  "class_distribution_per_split": {
+    "train": {
+      "Longitudinal Crack": 123,
+      "Transverse Crack": 92,
+      "Pothole": 66,
+      "Alligator Crack": 54
+    },
+    "val": {
+      "Longitudinal Crack": 25,
+      "Transverse Crack": 8,
+      "Pothole": 14,
+      "Alligator Crack": 12
+    },
+    "test": {
+      "Alligator Crack": 8,
+      "Longitudinal Crack": 36,
+      "Transverse Crack": 21,
+      "Pothole": 15
+    }
+  },
+  "classes": [
+    "Longitudinal Crack",
+    "Transverse Crack",
+    "Alligator Crack",
+    "Pothole"
+  ],
+  "rdd2022_label_map": {
+    "D00": 0,
+    "D10": 1,
+    "D20": 2,
+    "D40": 3
+  },
+  "seed": 42,
+  "data_yaml": "data/splits_cpu/data.yaml"
+}
